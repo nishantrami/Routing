@@ -1,16 +1,31 @@
-# React + Vite
+# 💻 Clothing Collections 2026 - Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This directory contains the React front-end application built with Vite, React Router, and Bootstrap.
 
-Currently, two official plugins are available:
+For the comprehensive project documentation, installation instructions, routing mapping, and directory structure, please refer to the main **[Root README.md](../README.md)**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Quick Setup Reference
 
-## React Compiler
+To run this application locally, execute the following commands in this directory:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+# 1. Install dependencies
+npm install
 
-## Expanding the ESLint configuration
+# 2. Start the development server (with HMR)
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 3. Build optimized assets for production
+npm run build
+
+# 4. Check for linting issues
+npm run lint
+```
+
+## 🛠️ Main Tech Stack
+- **React 19**
+- **Vite 8**
+- **React Router DOM 6**
+- **React Bootstrap 2** & **Bootstrap 5**
+- **Framer Motion 12**
+- **Lucide React**
